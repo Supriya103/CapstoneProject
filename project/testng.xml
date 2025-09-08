@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NopCommerceAutomationSuite" verbose="1" parallel="false">
+<listeners>
+   <listener class-name="utils.TestListener"/>
+</listeners>
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="tests.HomePageTest"/>
+      <class name="tests.SearchTest"/>
+      <class name="tests.RegisterTest"/>
+      <class name="tests.LoginTest"/>
+      <class name="tests.CartTest"/>
+      <class name="tests.ProductTest"/>
+      <class name="tests.RecentViewedProductsTest"/>
+       <class name="tests.ShoppingCartTest"/>
+       <class name="tests.CompareEmptyListTest"/>
+      <class name="tests.WishlistTest"/>
+      <class name="tests.CheckOutTest"/>
+      <class name="tests.NewsletterTest"/>
+      <class name="tests.ContactUsTest"/>
+      <class name="tests.SortingTest"/>
+      <class name="tests.MyAccountTest"/>
+       <class name="tests.NewsTest"/>
+        <class name="tests.CommentsTest"/>
+         <class name="tests.BlogTest"/>
+        <class name="tests.SocialMediaTest"/>
+        <class name="tests.TopMenuTest"/>
+        <class name="tests.NewProductsTest"/>  
+       <class name="tests.LogoutTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

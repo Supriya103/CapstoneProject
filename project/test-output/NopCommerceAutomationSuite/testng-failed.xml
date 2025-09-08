@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [NopCommerceAutomationSuite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="utils.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="tests.NewsletterTest">
+        <methods>
+          <include name="subscribeNewsletterTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.NewsletterTest -->
+      <class name="tests.CommentsTest">
+        <methods>
+          <include name="testAddCommentAndScroll"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.CommentsTest -->
+      <class name="tests.LogoutTest">
+        <methods>
+          <include name="userLogoutTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.LogoutTest -->
+      <class name="tests.MyAccountTest">
+        <methods>
+          <include name="testMyAccountSaveAndGoHome"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.MyAccountTest -->
+      <class name="tests.CheckOutTest">
+        <methods>
+          <include name="testProceedToCheckout"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- tests.CheckOutTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [NopCommerceAutomationSuite] -->
